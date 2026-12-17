@@ -75,5 +75,3 @@ Real root cause: the contact form's spam-protection honeypot field was hidden us
 Verified by temporarily disabling the overflow clipping and confirming zero horizontal overflow remained.
 
 ---
-
-*Built with [Claude Code](https://claude.com/claude-code).*
